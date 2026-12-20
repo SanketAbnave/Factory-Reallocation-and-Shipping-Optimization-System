@@ -1,0 +1,10 @@
+km_per_day,freight,moves,to,mean_time_saved_%,mean_profit_change_%
+400,0.02,6,Secret Factory,19.05,0.41
+400,0.05,6,Secret Factory,19.05,1.02
+400,0.1,6,Secret Factory,19.05,2.04
+800,0.02,5,Secret Factory,14.11,0.45
+800,0.05,5,Secret Factory,14.11,1.13
+800,0.1,6,Secret Factory,11.87,2.04
+1200,0.02,5,Secret Factory,9.76,0.45
+1200,0.05,6,Secret Factory,8.21,1.02
+1200,0.1,6,Secret Factory,8.21,2.04

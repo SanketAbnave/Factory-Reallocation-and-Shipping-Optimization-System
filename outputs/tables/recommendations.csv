@@ -1,0 +1,13 @@
+product,from,to,orders,time_saved_%,late_risk_change_pts,profit_change_%,breakeven_cost_rise_%,confidence_0_100,risk,score
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Secret Factory,1810,15.64,-2.54,1.28,3.19,58.78,Thin margin of safety,5.18
+Wonka Bar - Fudge Mallows,Lot's O' Nuts,Secret Factory,1818,16.47,-1.65,1.27,2.55,58.8,Thin margin of safety,5.17
+Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Secret Factory,2064,15.63,0.1,1.24,2.82,57.03,Thin margin of safety,4.5
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Secret Factory,2015,11.52,-4.37,0.89,1.68,74.19,Thin margin of safety,4.42
+Wonka Bar - Milk Chocolate,Wicked Choccy's,Secret Factory,2137,11.27,-4.26,0.99,1.83,73.56,Thin margin of safety,4.38
+Fun Dip,Sugar Shack,Secret Factory,3,24.79,-33.33,5.5,3.66,1.5,Low data,17.28
+SweeTARTS,Sugar Shack,Secret Factory,10,11.02,-40.0,3.24,2.83,4.5,Low data,14.37
+Nerds,Sugar Shack,Secret Factory,4,12.23,-25.0,3.35,2.93,2.0,Low data,10.99
+Laffy Taffy,Sugar Shack,Secret Factory,10,12.97,-20.0,2.59,4.29,4.5,Low data,9.54
+Fizzy Lifting Drinks,Sugar Shack,Secret Factory,6,14.66,-16.67,1.18,1.77,2.5,Low data,8.42
+Everlasting Gobstopper,Secret Factory,The Other Factory,3,8.77,0.0,0.13,0.51,1.0,Low data,2.26
+Hair Toffee,The Other Factory,Secret Factory,4,1.34,0.0,0.12,0.42,1.0,Low data,0.39

@@ -1,0 +1,76 @@
+factory,current,orders,avg_km,avg_days,time_saved_%,late_risk_change_pts,profit_change_%,breakeven_cost_rise_%,orders_closer_%,product
+Lot's O' Nuts,True,1810,2064.1,4.26,0.0,0.0,-0.0,-0.0,0.0,Wonka Bar - Nutty Crunch Surprise
+Wicked Choccy's,False,1810,1864.09,4.11,3.44,6.69,0.44,1.09,56.91,Wonka Bar - Nutty Crunch Surprise
+Sugar Shack,False,1810,1759.03,3.93,7.77,1.16,0.65,1.61,57.79,Wonka Bar - Nutty Crunch Surprise
+Secret Factory,False,1810,1445.95,3.59,15.64,-2.54,1.28,3.19,58.78,Wonka Bar - Nutty Crunch Surprise
+The Other Factory,False,1810,1514.68,3.66,13.94,-1.93,1.13,2.82,68.4,Wonka Bar - Nutty Crunch Surprise
+Lot's O' Nuts,True,1818,2107.42,4.28,0.0,0.0,-0.0,-0.0,0.0,Wonka Bar - Fudge Mallows
+Wicked Choccy's,False,1818,1869.13,4.1,4.38,6.0,0.41,0.81,57.32,Wonka Bar - Fudge Mallows
+Sugar Shack,False,1818,1768.69,3.9,8.88,1.71,0.65,1.29,58.53,Wonka Bar - Fudge Mallows
+Secret Factory,False,1818,1464.0,3.58,16.47,-1.65,1.27,2.55,58.8,Wonka Bar - Fudge Mallows
+The Other Factory,False,1818,1539.36,3.66,14.47,-0.55,1.12,2.23,68.7,Wonka Bar - Fudge Mallows
+Lot's O' Nuts,True,2064,2082.0,4.25,0.0,0.0,-0.0,-0.0,0.0,Wonka Bar -Scrumdiddlyumptious
+Wicked Choccy's,False,2064,1887.7,4.11,3.31,8.19,0.44,1.01,55.38,Wonka Bar -Scrumdiddlyumptious
+Sugar Shack,False,2064,1778.4,3.91,7.95,3.49,0.63,1.44,57.07,Wonka Bar -Scrumdiddlyumptious
+Secret Factory,False,2064,1480.45,3.58,15.63,0.1,1.24,2.82,57.03,Wonka Bar -Scrumdiddlyumptious
+The Other Factory,False,2064,1551.25,3.66,13.76,1.41,1.11,2.51,67.44,Wonka Bar -Scrumdiddlyumptious
+Lot's O' Nuts,False,2137,2109.85,4.77,-8.91,18.44,-0.43,0.0,42.12,Wonka Bar - Milk Chocolate
+Wicked Choccy's,True,2137,1870.38,4.38,0.0,0.0,-0.0,-0.0,0.0,Wonka Bar - Milk Chocolate
+Sugar Shack,False,2137,1757.14,4.27,2.58,5.43,0.3,0.56,45.48,Wonka Bar - Milk Chocolate
+Secret Factory,False,2137,1456.86,3.89,11.27,-4.26,0.99,1.83,73.56,Wonka Bar - Milk Chocolate
+The Other Factory,False,2137,1539.08,3.98,9.07,-5.38,0.81,1.5,65.79,Wonka Bar - Milk Chocolate
+Lot's O' Nuts,False,2015,2050.46,4.62,-7.22,18.26,-0.25,0.0,44.32,Wonka Bar - Triple Dazzle Caramel
+Wicked Choccy's,True,2015,1896.01,4.31,0.0,0.0,-0.0,-0.0,0.0,Wonka Bar - Triple Dazzle Caramel
+Sugar Shack,False,2015,1770.05,4.19,2.83,4.67,0.31,0.59,46.25,Wonka Bar - Triple Dazzle Caramel
+Secret Factory,False,2015,1475.53,3.81,11.52,-4.37,0.89,1.68,74.19,Wonka Bar - Triple Dazzle Caramel
+The Other Factory,False,2015,1549.89,3.9,9.58,-5.66,0.73,1.37,66.5,Wonka Bar - Triple Dazzle Caramel
+Lot's O' Nuts,False,10,2950.6,6.03,-31.2,10.0,-3.94,0.0,10.0,Laffy Taffy
+Wicked Choccy's,False,10,1286.08,3.95,14.04,-10.0,4.26,7.04,80.0,Laffy Taffy
+Sugar Shack,True,10,1802.62,4.6,0.0,0.0,-0.0,-0.0,0.0,Laffy Taffy
+Secret Factory,False,10,1325.45,4.0,12.97,-20.0,2.59,4.29,90.0,Laffy Taffy
+The Other Factory,False,10,1424.88,4.13,10.26,-20.0,3.03,5.0,80.0,Laffy Taffy
+Lot's O' Nuts,False,10,2333.42,5.72,-14.48,20.0,-5.01,0.0,40.0,SweeTARTS
+Wicked Choccy's,False,10,1589.76,4.79,4.11,-30.0,1.33,1.16,80.0,SweeTARTS
+Sugar Shack,True,10,1754.34,5.0,0.0,0.0,-0.0,-0.0,0.0,SweeTARTS
+Secret Factory,False,10,1313.44,4.45,11.02,-40.0,3.24,2.83,90.0,SweeTARTS
+The Other Factory,False,10,1358.75,4.51,9.89,-20.0,2.68,2.35,80.0,SweeTARTS
+Lot's O' Nuts,False,4,3288.17,6.99,-39.84,75.0,-11.56,0.0,0.0,Nerds
+Wicked Choccy's,False,4,1230.89,4.42,11.59,-25.0,3.07,2.68,100.0,Nerds
+Sugar Shack,True,4,1694.37,5.0,0.0,0.0,-0.0,-0.0,0.0,Nerds
+Secret Factory,False,4,1205.02,4.39,12.23,-25.0,3.35,2.93,100.0,Nerds
+The Other Factory,False,4,1448.74,4.69,6.14,-25.0,1.51,1.32,100.0,Nerds
+Lot's O' Nuts,False,3,2615.88,5.13,-39.81,0.0,-11.05,0.0,0.0,Fun Dip
+Wicked Choccy's,False,3,1030.3,3.14,14.25,-33.33,2.41,1.6,66.67,Fun Dip
+Sugar Shack,True,3,1448.23,3.67,0.0,0.0,-0.0,-0.0,0.0,Fun Dip
+Secret Factory,False,3,720.91,2.76,24.79,-33.33,5.5,3.66,100.0,Fun Dip
+The Other Factory,False,3,799.68,2.86,22.11,0.0,3.69,2.46,100.0,Fun Dip
+Lot's O' Nuts,False,6,2371.44,5.42,-20.36,16.67,-1.8,0.0,16.67,Fizzy Lifting Drinks
+Wicked Choccy's,False,6,1355.27,4.15,7.87,16.67,0.94,1.42,50.0,Fizzy Lifting Drinks
+Sugar Shack,True,6,1638.57,4.5,0.0,0.0,-0.0,-0.0,0.0,Fizzy Lifting Drinks
+Secret Factory,False,6,1110.67,3.84,14.66,-16.67,1.18,1.77,83.33,Fizzy Lifting Drinks
+The Other Factory,False,6,1233.73,3.99,11.25,0.0,0.98,1.47,83.33,Fizzy Lifting Drinks
+Lot's O' Nuts,False,3,1634.45,4.27,-6.75,33.33,-0.09,0.0,66.67,Everlasting Gobstopper
+Wicked Choccy's,False,3,1485.83,4.08,-2.1,0.0,-0.12,0.0,33.33,Everlasting Gobstopper
+Sugar Shack,False,3,1866.18,4.56,-13.99,0.0,-0.23,0.0,33.33,Everlasting Gobstopper
+Secret Factory,True,3,1418.61,4.0,0.0,0.0,-0.0,-0.0,0.0,Everlasting Gobstopper
+The Other Factory,False,3,1138.13,3.65,8.77,0.0,0.13,0.51,66.67,Everlasting Gobstopper
+Lot's O' Nuts,False,94,2141.36,5.0,-21.2,27.66,-0.3,0.0,40.43,Lickable Wallpaper
+Wicked Choccy's,False,94,1962.04,4.75,-15.2,11.7,-0.26,0.0,22.34,Lickable Wallpaper
+Sugar Shack,False,94,1718.83,4.45,-7.91,11.7,-0.13,0.0,38.3,Lickable Wallpaper
+Secret Factory,True,94,1460.65,4.13,0.0,0.0,-0.0,-0.0,0.0,Lickable Wallpaper
+The Other Factory,False,94,1607.64,4.31,-4.45,4.26,-0.07,0.0,20.21,Lickable Wallpaper
+Lot's O' Nuts,False,120,2245.45,5.26,-29.26,34.17,-9.02,0.0,32.5,Wonka Gum
+Wicked Choccy's,False,120,1580.76,4.4,-8.31,7.5,-1.36,0.0,35.83,Wonka Gum
+Sugar Shack,False,120,1728.41,4.59,-12.83,16.67,-3.78,0.0,22.5,Wonka Gum
+Secret Factory,True,120,1310.87,4.07,0.0,0.0,-0.0,-0.0,0.0,Wonka Gum
+The Other Factory,False,120,1351.86,4.12,-1.28,0.83,-0.19,0.0,32.5,Wonka Gum
+Lot's O' Nuts,False,4,1828.35,3.82,-1.83,0.0,0.42,1.46,50.0,Hair Toffee
+Wicked Choccy's,False,4,2022.01,4.06,-8.28,0.0,-0.55,0.0,50.0,Hair Toffee
+Sugar Shack,False,4,1975.56,4.0,-6.74,0.0,-0.09,0.0,25.0,Hair Toffee
+Secret Factory,False,4,1733.31,3.7,1.34,0.0,0.12,0.42,50.0,Hair Toffee
+The Other Factory,True,4,1773.48,3.75,0.0,0.0,-0.0,-0.0,0.0,Hair Toffee
+Lot's O' Nuts,False,96,2228.84,4.84,-21.42,18.75,-15.33,0.0,31.25,Kazookles
+Wicked Choccy's,False,96,1822.78,4.29,-7.59,6.25,-3.73,0.0,45.83,Kazookles
+Sugar Shack,False,96,1883.97,4.36,-9.37,10.42,-6.61,0.0,30.21,Kazookles
+Secret Factory,False,96,1560.35,3.96,0.72,2.08,0.45,0.04,70.83,Kazookles
+The Other Factory,True,96,1589.12,3.99,0.0,0.0,-0.0,-0.0,0.0,Kazookles
