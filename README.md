@@ -26,6 +26,5 @@ Predicts shipping lead time, simulates every product at all five factories and r
 3. 800 km equals one transit day; freight is $0.05 per unit per 1,000 km.
 4. The data has no factory capacity or factory-specific production cost.
 
-## Deploy
-Push this folder to GitHub, then create an app on https://share.streamlit.io with `app.py` as the main file.
-Check that the data may be made public first.
+## Live Link
+https://sanketabnave-factory-reallocation-shipping-optimizat-app-9vga9d.streamlit.app/
