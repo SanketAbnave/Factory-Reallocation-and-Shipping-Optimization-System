@@ -144,7 +144,7 @@ Start the dashboard with `streamlit run app.py`, not an editor's Run button. If 
 1. Push this folder, including `data/`, to a GitHub repository. Check first that the data may be made public.
 2. Sign in at https://share.streamlit.io with GitHub.
 3. Choose **Create app**, select the repository and set the main file to `app.py`.
-4. live link : `[https://<your-app>.streamlit.app](https://sanketabnave-factory-reallocation-shipping-optimizat-app-9vga9d.streamlit.app/)`
+4. live link : https://sanketabnave-factory-reallocation-shipping-optimizat-app-9vga9d.streamlit.app/
 
 ## Tech stack
 Python, pandas, NumPy, scikit-learn, matplotlib, Streamlit, pytest.
